@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>bicky_nani_021 | Speaker Store</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home"><span class="brand-mark">BN</span><span>bicky_nani_021<small>SPEAKER STORE</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  <nav id="mainNav">
+    <a href="#home">Home</a><a href="#speakers">Speaker Name</a><a href="#about">About</a><a href="#contact">Contact</a>
+    <button class="nav-btn" id="loginBtn">Login</button><button class="nav-btn outline" id="logoutBtn">Logout</button>
+  </nav>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow">POWER YOUR SOUND • OWN THE MOMENT</p>
+    <h1>Feel the <span>LOW END.</span><br>Hear every detail.</h1>
+    <p class="hero-lead">Black-box DJ bass speakers and clean-sound systems for parties, stages and everyday listening.</p>
+    <div class="hero-points"><span>● Deep, punchy bass</span><span>● Loud &amp; clean sound</span><span>● Built for the beat</span></div>
+    <a class="gold-btn" href="#speakers">Explore speakers <b>↗</b></a>
+  </div>
+  <div class="hero-art"><div class="halo"></div><img src="images/speaker-01.svg" alt="Black DJ bass speaker" class="hero-speaker"><div class="sound-tag">BASS<br><b>MODE</b></div></div>
+</section>
+<section class="feature-strip">
+  <div><strong>30</strong><span>Speaker models</span></div><div><strong>100%</strong><span>Black cabinet style</span></div><div><strong>PRO</strong><span>DJ &amp; event sound</span></div><div><strong>LOUD</strong><span>Clean sound focus</span></div>
+</section>
+<section class="section" id="speakers">
+  <div class="section-heading"><div><p class="eyebrow">THE COLLECTION</p><h2>Find your <span>sound.</span></h2><p class="muted">Choose a speaker to buy or reserve for your next event.</p></div>
+  <div class="filters"><input id="searchInput" type="search" placeholder="Search speakers..."><select id="categoryFilter"><option value="all">All speakers</option><option>DJ Bass Tower</option><option>Pro Bass Cabinet</option><option>Portable PA Speaker</option><option>Dual Woofer Box</option><option>Stage Monitor</option></select></div></div>
+  <div class="product-grid" id="productGrid"></div>
+</section>
+<section class="about-section" id="about"><div class="about-visual"><img src="images/speaker-08.svg" alt="Black speaker cabinet"><div class="about-stamp">BUILT<br>FOR BASS</div></div>
+<div><p class="eyebrow">ABOUT bicky_nani_021</p><h2>Big bass.<br><span>Clean sound.</span></h2><p>Welcome to bicky_nani_021 Speaker Store. Explore black-finish DJ bass boxes, portable PA speakers and stage-ready cabinets. Whether you are setting up a DJ night, a celebration or a sound system, choose a speaker that matches your space and your sound.</p>
+<div class="selling-points"><p><b>01 / Deep bass response</b><br><span>Feel the beat with powerful low frequencies.</span></p><p><b>02 / Loud &amp; clear output</b><br><span>Enjoy detail and clarity at higher volume.</span></p><p><b>03 / Booking &amp; purchase</b><br><span>Reserve for an event or place a purchase request.</span></p></div></div></section>
+<section class="contact-section" id="contact"><div><p class="eyebrow">GET IN TOUCH</p><h2>Let's make some <span>noise.</span></h2><p class="muted">Questions about a speaker, booking or purchase? Send us a message.</p></div>
+<div class="contact-details"><p><span>ADDRESS</span><b>bicky_nani_021 Speaker Store, Main Road, Hyd, India</b></p><p><span>LOCATION</span><b>hyderabad</b></p><p><span>EMAIL</span><b>pranithkommula491@gmail.com</b></p></div></section>
+</main>
+<footer><a class="brand" href="#home"><span class="brand-mark">BN</span><span>bicky_nani_021<small>SPEAKER STORE</small></span></a><p>Deep bass. Clean sound. Every beat matters.</p><small>© 2026 bicky_nani_021 Speaker Store</small></footer>
+<div class="modal-backdrop" id="modalBackdrop"><div class="modal"><button class="close-modal" id="closeModal">×</button><p class="eyebrow">WELCOME BACK</p><h3 id="modalTitle">Login</h3><form id="authForm"><label>Name<input id="userName" required placeholder="Your name"></label><label>Email<input id="userEmail" type="email" required placeholder="you@example.com"></label><button class="gold-btn full" type="submit">Continue</button></form><p class="modal-note">Demo login for this store interface.</p></div></div>
+<div class="toast" id="toast"></div>
+<script src="js/app.js"></script>
+</body></html>

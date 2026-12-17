@@ -1,0 +1,41 @@
+bicky_nani_021 SPEAKER STORE - QUICK START
+
+1) FRONTEND
+- Open frontend/index.html in a browser, or use VS Code Live Server.
+- The frontend shows 30 locally included black speaker illustrations.
+- Login is a simple demo UI; it is not production authentication.
+
+2) BACKEND (Windows PowerShell)
+- Install JDK 17 and Maven.
+- Open PowerShell inside the backend folder.
+- Run: mvn spring-boot:run
+- API health check: http://localhost:8080/api/health
+- Orders are saved to a local H2 database by default.
+- H2 console: http://localhost:8080/h2-console
+  JDBC URL: jdbc:h2:file:./data/speakerstore
+  User: sa | Password: (blank)
+
+3) MYSQL CONFIGURATION
+Set environment variables before running:
+$env:DB_URL="jdbc:mysql://HOST:3306/DATABASE?useSSL=true&allowPublicKeyRetrieval=true&serverTimezone=UTC"
+$env:DB_USERNAME="YOUR_USERNAME"
+$env:DB_PASSWORD="YOUR_PASSWORD"
+$env:DB_DRIVER="com.mysql.cj.jdbc.Driver"
+Then run: mvn spring-boot:run
+
+4) FRONTEND API
+Default API URL is http://localhost:8080/api.
+To change it, run in browser developer console:
+localStorage.setItem('speakerApiBase','https://YOUR-BACKEND-DOMAIN/api')
+Then refresh.
+
+5) RENDER BACKEND
+- Create a Web Service from your GitHub repository.
+- Root Directory: backend
+- Runtime: Docker
+- Dockerfile is included in backend/Dockerfile.
+- Add DB_URL, DB_USERNAME, DB_PASSWORD and DB_DRIVER for hosted MySQL.
+- Set frontend API base to https://YOUR-RENDER-SERVICE.onrender.com/api.
+
+IMPORTANT
+This is a starter/demo commerce app. The login is browser-only demo login and orders are booking/purchase requests, not payment processing. Before public production use, add secure authentication, server-side product catalogue and payment gateway, HTTPS, validation, and privacy/security controls.
